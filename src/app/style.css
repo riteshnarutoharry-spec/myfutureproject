@@ -1,0 +1,54 @@
+.rotate {
+  transition: transform 0.2s ease;
+}
+
+.rotate-180 {
+  transform: rotate(180deg);
+}
+
+.rotate-0 {
+  transform: rotate(0deg);
+}
+.customerDetailsShadow{
+  box-shadow: "0px 11px 30px 0px #0000001F" 
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+
+.dropdown-position {
+  position: absolute;
+  top: var(--dropdown-top);
+  left: var(--dropdown-left);
+  width: var(--dropdown-width);
+
+}
+
+
+.zoom-container {
+  --x: 0px;
+  --y: 0px;
+  --zoom: 1;
+}
+
+.zoom-container[data-x] {
+  --x: attr(data-x px);
+}
+
+.zoom-container[data-y] {
+  --y: attr(data-y px);
+}
+
+.zoom-container[data-zoom] {
+  --zoom: attr(data-zoom number);
+}
+
+
+[data-left] {
+  --viewer-left: attr(data-left %);
+}
+
+[data-right] {
+  --viewer-right: attr(data-right %);
+}

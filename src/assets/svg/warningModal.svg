@@ -1,0 +1,22 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 512 512"
+  width="none"
+  height="none"
+  fill="none"
+>
+  <!-- Outer soft red circle -->
+  <circle cx="256" cy="256" r="200" fill="#FEEEEE" />
+
+  <!-- Inner red circle -->
+  <circle cx="256" cy="256" r="120" fill="#FF6B6B" />
+
+  <!-- Exclamation mark group centered using transform -->
+  <g transform="translate(256, 256)">
+    <!-- Vertical bar -->
+    <rect x="-8" y="-50" width="16" height="60" rx="8" fill="white" />
+    
+    <!-- Dot below the bar -->
+    <circle cx="0" cy="40" r="10" fill="white" />
+  </g>
+</svg>

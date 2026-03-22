@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="70px" height="70px" viewBox="0 0 70 70" version="1.1">
+<defs>
+<linearGradient id="linear0" gradientUnits="userSpaceOnUse" x1="1.932" y1="-7.98" x2="76.019997" y2="68.124001" gradientTransform="matrix(0.833333,0,0,0.833333,0,0)">
+<stop offset="0" style="stop-color:rgb(60.784314%,90.980392%,49.411765%);stop-opacity:1;"/>
+<stop offset="1" style="stop-color:rgb(41.960784%,74.509804%,30.196078%);stop-opacity:1;"/>
+</linearGradient>
+</defs>
+<g id="surface1">
+<path style=" stroke:none;fill-rule:nonzero;fill:url(#linear0);" d="M 35 70 C 54.328125 70 70 54.328125 70 35 C 70 15.671875 54.328125 0 35 0 C 15.671875 0 0 15.671875 0 35 C 0 54.328125 15.671875 70 35 70 Z M 35 70 "/>
+<path style="fill:none;stroke-width:4;stroke-linecap:round;stroke-linejoin:miter;stroke:rgb(100%,100%,100%);stroke-opacity:1;stroke-miterlimit:4;" d="M 26.001562 43.054688 L 35.94375 53.001562 " transform="matrix(0.833333,0,0,0.833333,0,0)"/>
+<path style="fill:none;stroke-width:4;stroke-linecap:round;stroke-linejoin:miter;stroke:rgb(100%,100%,100%);stroke-opacity:1;stroke-miterlimit:4;" d="M 57.946875 30.998437 L 35.94375 53.001562 " transform="matrix(0.833333,0,0,0.833333,0,0)"/>
+</g>
+</svg>

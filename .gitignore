@@ -1,0 +1,11 @@
+node_modules/
+.next/
+.swc/
+.*.lock
+package-lock.json
+yarn.lock
+.env.development
+.env.production
+.env.qa
+.env.local
+.DS_Store
